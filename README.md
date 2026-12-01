@@ -6,6 +6,12 @@
 ![Plataforma](https://img.shields.io/badge/plataforma-BK4819-333333)
 ![Estado](https://img.shields.io/badge/estado-experimental-orange)
 
+<p align="center">
+  <img src="docs/imagenes/darkfran-arranque.png" alt="Logotipo DarkFran" width="320">
+</p>
+
+*Recurso gráfico real empleado en el arranque desde la versión 1.5, ampliado para su visualización. No es una fotografía de la pantalla ni una captura de 2.0.*
+
 DarkFran es un proyecto independiente de investigación electrónica y modificación de firmware embebido. Su objetivo es ampliar las capacidades de monitorización RF y mejorar la interfaz del Baofeng UV-5RH Pro Max, reutilizando las funciones originales del dispositivo sin modificar intencionadamente los parámetros de transmisión.
 
 ## Estado del proyecto
